@@ -175,14 +175,14 @@ The _generated test file_ depends on ArchUnit. Add this to the project where the
 <dependency>
     <groupId>com.tngtech.archunit</groupId>
     <artifactId>archunit-junit5</artifactId>
-    <version>1.5.0</version>
+    <version>1.5.1</version>
     <scope>test</scope>
 </dependency>
 ```
 
 ```kotlin
 // Gradle (Kotlin DSL)
-testImplementation("com.tngtech.archunit:archunit-junit5:1.5.0")
+testImplementation("com.tngtech.archunit:archunit-junit5:1.5.1")
 ```
 
 ---
